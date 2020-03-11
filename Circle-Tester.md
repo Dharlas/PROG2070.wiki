@@ -1,0 +1,1 @@
+This assignment was to make a circle and test its parameters. The circle is its own class and the main application interacts with the circle class
